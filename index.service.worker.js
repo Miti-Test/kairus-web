@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1797175999|5446873';
+const CACHE_VERSION = '1797177539|5443651';
 /** @type {string} */
 const CACHE_PREFIX = 'Kairus-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
